@@ -1,6 +1,7 @@
 /*.rbxmx
 Packages/*
 !Packages/.robloxrc
+node_modules
 rotriever.lock
 
 # Selene
