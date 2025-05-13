@@ -1,5 +1,5 @@
 {
-    "name": "LuaChalk",
+    "name": "ChalkLua",
     "tree": {
         "$path": "src"
     }
