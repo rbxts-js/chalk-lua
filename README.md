@@ -15,7 +15,7 @@ A Lua port of the open source JS terminal string styling library [Chalk](https:/
 
 Add this package to your `[dependencies]` in your `wally.toml`.
 ```toml
-Chalk = "roblox/chalk-lua@0.3.0"
+Chalk = "roblox/chalk-lua@0.3.1"
 ```
 
 Run `wally install` to install the package. See the [Wally page for `roblox/chalk-lua`](https://wally.run/package/roblox/chalk-lua) for available versions.
@@ -37,7 +37,7 @@ your inventory, then drag it into your place in Roblox Studio (typically under
 
 Add this package to your `[dependencies]` in your `rotriever.toml`.
 ```
-Chalk = "github.com/roblox/chalk-lua@0.3.0"
+Chalk = "github.com/roblox/chalk-lua@0.3.1"
 ```
 Run `rotrieve install` to install the package.
 

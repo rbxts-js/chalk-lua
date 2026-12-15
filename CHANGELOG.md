@@ -2,6 +2,9 @@
 
 ## Not released
 
+## 0.3.1
+* Republish with no changes.
+
 ## 0.3.0
 * Enable chalk in non-Roblox or OCALE environments. ([#20](https://github.com/Roblox/chalk-lua-internal/pull/20))
 
