@@ -2,6 +2,9 @@
 
 ## Not released
 
+## 0.3.2
+* Bump lute dependency.
+
 ## 0.3.1
 * Republish with no changes.
 
